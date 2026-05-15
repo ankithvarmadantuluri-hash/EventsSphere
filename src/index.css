@@ -1,0 +1,913 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #1c1c1c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.navbar h2 {
+  color: #a855f7;
+}
+
+.navbar div {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #a855f7;
+}
+
+/* HOME */
+
+/* HOME PAGE */
+
+.home-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      to bottom right,
+      #0f172a,
+      #1e1b4b,
+      #312e81
+    );
+
+  color: white;
+}
+
+/* HERO */
+
+.hero-section {
+  height: 90vh;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.hero-section h1 {
+  font-size: 80px;
+  margin-bottom: 20px;
+
+  color: #c084fc;
+
+  text-shadow:
+    0 0 20px rgba(192, 132, 252, 0.7);
+}
+
+.hero-section p {
+  max-width: 700px;
+
+  font-size: 22px;
+
+  line-height: 1.8;
+
+  color: #d1d5db;
+
+  margin-bottom: 30px;
+}
+
+.hero-section button {
+  padding: 15px 30px;
+
+  font-size: 18px;
+}
+
+/* ABOUT */
+
+.about-section {
+  padding: 80px 50px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      to right,
+      #111827,
+      #1f2937
+    );
+}
+
+.about-section h2 {
+  font-size: 40px;
+
+  margin-bottom: 30px;
+}
+
+.about-section p {
+  max-width: 900px;
+
+  margin: 20px auto;
+
+  line-height: 1.8;
+
+  font-size: 18px;
+
+  color: #d1d5db;
+}
+
+/* CONTACT */
+
+.contact-section {
+  padding: 80px 50px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      to right,
+      #312e81,
+      #4c1d95
+    );
+}
+
+.contact-section h2 {
+  font-size: 40px;
+
+  margin-bottom: 30px;
+}
+
+.contact-section p {
+  margin: 15px 0;
+
+  font-size: 18px;
+
+  color: #e5e7eb;
+}
+
+/* FOOTER */
+
+.footer {
+  background: black;
+
+  padding: 25px;
+
+  text-align: center;
+
+  color: #9ca3af;
+}
+
+/* EVENTS PAGE BG */
+
+.events-container {
+  background:
+    linear-gradient(
+      to bottom,
+      #0f172a,
+      #111827
+    );
+
+  min-height: 100vh;
+}
+
+/* DETAILS PAGE BG */
+
+.details {
+  background:
+    linear-gradient(
+      to bottom right,
+      #111827,
+      #1e3a8a
+    );
+
+  min-height: 100vh;
+
+  border-radius: 20px;
+}
+
+/* CART PAGE BG */
+
+.cart-page {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      to bottom right,
+      #111827,
+      #312e81
+    );
+}
+
+/* DASHBOARD BG */
+
+.dashboard {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      to bottom right,
+      #0f172a,
+      #4c1d95
+    );
+}
+
+/* LOGIN BG */
+
+.login-form {
+  background:
+    linear-gradient(
+      to bottom right,
+      #1e1b4b,
+      #312e81
+    );
+}
+
+/* EVENTS */
+
+.events-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+/* EVENT CARD */
+
+.card {
+  background: #1b1b1b;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 15px 15px 5px;
+}
+
+.card p {
+  padding: 5px 15px;
+  color: #d1d1d1;
+}
+
+.card button {
+  margin: 15px;
+}
+
+/* BUTTONS */
+
+button {
+  background: #9333ea;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #7e22ce;
+}
+
+/* EVENT DETAILS */
+
+.details {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.details img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.details h1 {
+  margin-bottom: 10px;
+}
+
+.details p {
+  margin: 10px 0;
+  color: #d1d1d1;
+}
+
+/* LOGIN */
+
+.login-form {
+  width: 350px;
+  margin: 100px auto;
+  background: #1b1b1b;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-form h2 {
+  text-align: center;
+}
+
+.login-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* CART */
+
+/* CART PAGE */
+
+.cart-page {
+  padding: 40px;
+}
+
+.cart-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cart-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  background: #1b1b1b;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.cart-item:hover {
+  transform: translateY(-3px);
+}
+
+.cart-item h3 {
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.cart-item p {
+  color: #cfcfcf;
+  margin: 5px 0;
+}
+
+.cart-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.cart-total {
+  margin-top: 40px;
+  text-align: right;
+}
+
+.cart-total h2 {
+  margin-bottom: 20px;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  padding: 50px;
+}
+
+.dashboard h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-card {
+  background: #1b1b1b;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.dashboard-card h2 {
+  margin-bottom: 20px;
+}
+
+.dashboard-card p {
+  margin: 15px 0;
+  color: #d1d1d1;
+  font-size: 18px;
+}
+
+.dashboard-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* EMPTY CART */
+
+.empty-cart {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.empty-cart h2 {
+  margin-bottom: 20px;
+}
+
+/* CHECKOUT */
+
+.checkout {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.checkout h1 {
+  color: #22c55e;
+  margin-bottom: 20px;
+}
+
+/* SEAT SELECTOR */
+
+.seat-container {
+  margin-top: 40px;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 60px);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.seat {
+  width: 60px;
+  height: 60px;
+  background: white;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.seat:hover {
+  transform: scale(1.05);
+}
+
+.selected {
+  background: #22c55e;
+  color: white;
+}
+
+.booked {
+  background: gray;
+  color: white;
+  cursor: not-allowed;
+}
+
+.seat-info {
+  margin-top: 30px;
+}
+
+.seat-info p {
+  margin: 10px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .home h1 {
+    font-size: 40px;
+  }
+
+  .details img {
+    height: 300px;
+  }
+
+  .seat-grid {
+    grid-template-columns: repeat(4, 60px);
+  }
+}
+/* EXPLORE EVENTS BUTTON */
+
+.hero-section button {
+
+  background:
+    linear-gradient(
+      to right,
+      #9333ea,
+      #2563eb
+    );
+
+  color: white;
+
+  border: none;
+
+  padding: 15px 35px;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow:
+    0 4px 15px
+    rgba(147, 51, 234, 0.4);
+}
+
+.hero-section button:hover {
+
+  transform: translateY(-5px);
+
+  background:
+    linear-gradient(
+      to right,
+      #7e22ce,
+      #1d4ed8
+    );
+
+  box-shadow:
+    0 8px 20px
+    rgba(37, 99, 235, 0.5);
+}
+
+.hero-section button:active {
+
+  transform: scale(0.96);
+}
+/* CHECKOUT PAGE */
+
+.checkout-page {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      to bottom right,
+      #111827,
+      #312e81,
+      #4c1d95
+    );
+
+  padding: 20px;
+}
+
+.checkout-card {
+
+  background:
+    rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(10px);
+
+  padding: 50px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  max-width: 700px;
+
+  box-shadow:
+    0 8px 30px
+    rgba(0, 0, 0, 0.4);
+}
+
+.checkout-card h1 {
+
+  font-size: 45px;
+
+  margin-bottom: 25px;
+
+  color: #22c55e;
+}
+
+.checkout-card p {
+
+  font-size: 20px;
+
+  line-height: 1.8;
+
+  margin: 15px 0;
+
+  color: #e5e7eb;
+}
+/* ORDERS PAGE */
+
+.orders-page {
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  background:
+    linear-gradient(
+      to bottom right,
+      #0f172a,
+      #312e81
+    );
+}
+
+.orders-page h1 {
+
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+.order-card {
+
+  background:
+    rgba(255,255,255,0.08);
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  margin-bottom: 25px;
+
+  backdrop-filter: blur(8px);
+}
+
+.order-card h2 {
+
+  margin-bottom: 15px;
+}
+
+.order-card p {
+
+  margin: 10px 0;
+
+  color: #d1d5db;
+}
+/* CHECKOUT BUTTON */
+
+.checkout-card button {
+
+  margin-top: 30px;
+
+  background:
+    linear-gradient(
+      to right,
+      #9333ea,
+      #2563eb
+    );
+
+  padding: 14px 28px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  color: white;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.checkout-card button:hover {
+
+  transform: translateY(-3px);
+
+  background:
+    linear-gradient(
+      to right,
+      #7e22ce,
+      #1d4ed8
+    );
+}
+/* GO TO CART BUTTON */
+
+.goto-cart-btn {
+
+  margin-top: 30px;
+
+  background:
+    linear-gradient(
+      to right,
+      #22c55e,
+      #16a34a
+    );
+
+  padding: 14px 28px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.goto-cart-btn:hover {
+
+  transform: translateY(-3px);
+
+  background:
+    linear-gradient(
+      to right,
+      #16a34a,
+      #15803d
+    );
+}
+/* CANCEL BUTTON */
+
+.cancel-btn {
+
+  margin-top: 20px;
+
+  background:
+    linear-gradient(
+      to right,
+      #ef4444,
+      #dc2626
+    );
+
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+/* CONFIRM BUTTON */
+
+.confirm-cancel-btn {
+
+  margin-top: 20px;
+
+  background:
+    linear-gradient(
+      to right,
+      #f59e0b,
+      #d97706
+    );
+
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+/* BLOCKED SEATS */
+
+.booked {
+
+  background: gray;
+
+  cursor: not-allowed;
+
+  opacity: 0.7;
+}
+/* BACK TO EVENTS BUTTON */
+
+.back-events-btn {
+
+  margin-top: 20px;
+  margin-left: 15px;
+
+  background:
+    linear-gradient(
+      to right,
+      #2563eb,
+      #1d4ed8
+    );
+
+  padding: 14px 26px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.back-events-btn:hover {
+
+  transform: translateY(-3px);
+}
+
+/* BROWSE MORE EVENTS */
+
+.browse-events-container {
+
+  text-align: center;
+
+  margin-top: 40px;
+}
+
+.browse-events-btn {
+
+  background:
+    linear-gradient(
+      to right,
+      #9333ea,
+      #2563eb
+    );
+
+  padding: 15px 30px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.browse-events-btn:hover {
+
+  transform: translateY(-4px);
+}
